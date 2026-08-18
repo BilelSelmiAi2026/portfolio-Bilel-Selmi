@@ -1,0 +1,22 @@
+{
+  "files": {
+    "main.css": "/portfolio-Bilel-Selmi/static/css/main.c6681b0a.css",
+    "main.js": "/portfolio-Bilel-Selmi/static/js/main.ca8e0ad7.js",
+    "static/js/453.33fe95c0.chunk.js": "/portfolio-Bilel-Selmi/static/js/453.33fe95c0.chunk.js",
+    "static/media/tavie.png": "/portfolio-Bilel-Selmi/static/media/tavie.f582fbc1d0d691b8de85.png",
+    "static/media/bg-light.png": "/portfolio-Bilel-Selmi/static/media/bg-light.bac0efb485244a522981.png",
+    "static/media/autoident.png": "/portfolio-Bilel-Selmi/static/media/autoident.b36e43ded4c9f3a627c1.png",
+    "static/media/bg-dark.png": "/portfolio-Bilel-Selmi/static/media/bg-dark.f420c6b8458af72de935.png",
+    "static/media/videoident.png": "/portfolio-Bilel-Selmi/static/media/videoident.463e36ac83fbc28604ce.png",
+    "static/media/btl.png": "/portfolio-Bilel-Selmi/static/media/btl.f194662cd4826d12976b.png",
+    "static/media/profile.jpg": "/portfolio-Bilel-Selmi/static/media/profile.264af754e042a57879ef.jpg",
+    "index.html": "/portfolio-Bilel-Selmi/index.html",
+    "main.c6681b0a.css.map": "/portfolio-Bilel-Selmi/static/css/main.c6681b0a.css.map",
+    "main.ca8e0ad7.js.map": "/portfolio-Bilel-Selmi/static/js/main.ca8e0ad7.js.map",
+    "453.33fe95c0.chunk.js.map": "/portfolio-Bilel-Selmi/static/js/453.33fe95c0.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c6681b0a.css",
+    "static/js/main.ca8e0ad7.js"
+  ]
+}
